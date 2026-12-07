@@ -8,7 +8,7 @@ export default defineConfig({
   cleanUrls: true,
   lastUpdated: true,
   head: [
-    ['meta', { name: 'theme-color', content: '#101418' }],
+    ['meta', { name: 'theme-color', content: '#0c0f14' }],
     ['link', { rel: 'icon', href: './logo.svg', type: 'image/svg+xml' }]
   ],
   themeConfig: {
@@ -28,7 +28,7 @@ export default defineConfig({
           items: [
             { text: '开始使用', link: '/guide/' },
             { text: 'Docker 部署', link: '/guide/docker' },
-            { text: '运行 JAR', link: '/guide/jar' }
+            { text: '二进制部署', link: '/guide/binary' }
           ]
         }
       ],

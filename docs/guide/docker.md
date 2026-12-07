@@ -46,7 +46,7 @@ docker compose up -d
 
 ## 自更新
 
-进入设置的“关于”页面检查新版本。Docker 部署可以直接安装更新：Open Panel 下载 Release JAR 并校验 SHA-256，替换成功后由容器启动脚本自动重启 Java 进程，不需要重建容器。Docker 管理页会隐藏 Open Panel 自身容器。
+进入设置的“关于”页面检查新版本。Docker 部署可以直接安装更新：Open Panel 下载对应架构的 Release 二进制文件并校验 SHA-256，替换成功后由容器启动脚本自动重启服务进程，不需要重建容器。Docker 管理页会隐藏 Open Panel 自身容器。
 
 也可以通过镜像完成完整升级：
 

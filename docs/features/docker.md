@@ -11,7 +11,7 @@ volumes:
   - /var/run/docker.sock:/var/run/docker.sock:ro
 ```
 
-直接运行 JAR 时，Open Panel 会依次检测 `/var/run/docker.sock`、`/run/docker.sock`、当前用户的 Docker Desktop Socket，也支持 `DOCKER_HOST`。
+直接运行二进制文件时，Open Panel 会依次检测 `/var/run/docker.sock`、`/run/docker.sock`、当前用户的 Docker Desktop Socket，也支持 `DOCKER_HOST`。
 
 首次启动检测到 Docker 后，会自动增加 Docker 分组。分组不会自动添加所有容器，需由管理员选择需要展示的容器。
 
@@ -29,7 +29,7 @@ volumes:
 
 容器操作只允许已登录管理员执行，匿名只读访客不能控制容器。
 
-设置中的 Docker 页面会显示容器运行时间，也可以直接启动、停止和重启容器。每个容器都提供 Compose 查看入口，可根据当前 inspect 配置生成并复制 `docker-compose.yaml`，包含镜像、容器名、环境变量、端口、挂载、网络、标签和重启策略等信息。内置 bridge 会明确输出 `network_mode: bridge`，用户自定义网络则通过 `networks` 引用。
+设置中的 Docker 页面以透明化卡片展示容器状态、镜像名与运行时间，支持实时搜索（按容器名称、镜像或状态过滤）与多维度排序（名称 A → Z / Z → A、运行状态优先、运行时间最长 / 最短），且无论选择哪种排序方式，有可用更新的容器都会始终优先置顶。管理员可直接启动、停止和重启容器；每个容器都提供 Compose 胶囊入口，可根据当前 inspect 配置生成并复制 `docker-compose.yaml`，包含镜像、容器名、环境变量、端口、挂载、网络、标签和重启策略等信息。内置 bridge 会明确输出 `network_mode: bridge`，用户自定义网络则通过 `networks` 引用。
 
 点击“清理镜像”后会先列出所有待清理镜像及其大小，管理员确认后才执行删除，并反馈删除数量和释放空间。停止状态容器仍然引用的镜像不会被删除；更新时保留的旧 Hash 镜像如果已不再被容器引用，也会包含在清理范围内。
 

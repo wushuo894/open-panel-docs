@@ -8,7 +8,7 @@ import GitHubReleases from '../.vitepress/theme/components/GitHubReleases.vue'
 
 ## Docker 部署
 
-Docker 部署可直接在关于页面安装更新。Open Panel 会下载并校验 GitHub Release JAR，在容器内替换程序后由启动脚本重启 Java 进程，不需要重建当前容器。
+Docker 部署可直接在关于页面安装更新。Open Panel 会下载并校验对应架构的 GitHub Release 二进制文件，在容器内替换程序后由启动脚本自动重启服务进程，不需要重建当前容器。
 
 也可以通过镜像完成完整升级：
 
@@ -17,9 +17,9 @@ docker compose pull
 docker compose up -d
 ```
 
-## JAR 部署
+## 二进制部署
 
-非 Windows、非容器环境可以在设置页安装更新。更新过程会校验发行文件的 SHA-256，完成后替换程序并重启。
+非 Windows、非容器环境可以在设置页安装更新。更新过程会校验对应架构发行文件的 SHA-256，完成后替换程序并重启。
 
 ## 更新日志
 

@@ -1,13 +1,13 @@
 # 开始使用
 
-Open Panel 可以通过 Docker 或可执行 JAR 部署。家庭服务器、NAS 等长期运行环境推荐使用 Docker；需要直接访问本机目录或便于调试时，也可以运行 JAR。
+Open Panel 可以通过 Docker 或 Go 单二进制文件部署。家庭服务器、NAS 等长期运行环境推荐使用 Docker；需要直接访问本机目录或便于调试时，也可以直接运行二进制程序。
 
 ## 部署方式
 
 | 方式 | 适合场景 | 运行要求 |
 | --- | --- | --- |
 | [Docker](/guide/docker) | NAS、家庭服务器、长期运行 | Docker 与 Docker Compose |
-| [JAR](/guide/jar) | 本机运行、开发调试 | JDK 25 或更高版本 |
+| [二进制部署](/guide/binary) | 本机运行、轻量化部署与调试 | 无额外运行时依赖（源码编译需 Go 1.26+） |
 
 ## 首次初始化
 
